@@ -15,36 +15,53 @@
  */
 class Solution {
     public TreeNode invertTree(TreeNode root) {
-        if(root == null)
+        // if(root == null)
+        // {
+        //     return null;
+        // }
+
+        // final Queue<TreeNode> queue = new LinkedList<>();
+        // // first add the root node
+        // queue.add(root);
+
+
+        // // Loop through the subtrees
+        // while(!queue.isEmpty())
+        // {
+        //     final TreeNode node = queue.poll();
+
+        //     // Swap the nodes
+        //     final TreeNode temp = node.left;
+        //     node.left = node.right;
+        //     node.right = temp;
+
+        //     // Add the left and right of this node to the queue
+        //     if(node.left != null)
+        //     {
+        //         queue.add(node.left);
+        //     }
+        //     if(node.right!=null)
+        //     {
+        //         queue.add(node.right);
+        //     }
+        // }
+        // return root;
+
+
+
+        //  Implementation with recursion
+
+        if(root==null)
         {
             return null;
         }
+            TreeNode left = invertTree(root.left);
+            TreeNode right = invertTree(root.right);
 
-        final Queue<TreeNode> queue = new LinkedList<>();
-        // first add the root node
-        queue.add(root);
+            root.left = right;
+            root.right = left;
+        
 
-
-        // Loop through the subtrees
-        while(!queue.isEmpty())
-        {
-            final TreeNode node = queue.poll();
-
-            // Swap the nodes
-            final TreeNode temp = node.left;
-            node.left = node.right;
-            node.right = temp;
-
-            // Add the left and right of this node to the queue
-            if(node.left != null)
-            {
-                queue.add(node.left);
-            }
-            if(node.right!=null)
-            {
-                queue.add(node.right);
-            }
-        }
         return root;
     }
 }
