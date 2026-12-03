@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0238-product-of-array-except-self) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0498-diagonal-traverse](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0498-diagonal-traverse) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0404-sum-of-left-leaves) |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0404-sum-of-left-leaves](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0404-sum-of-left-leaves) |
@@ -468,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0200-number-of-islands) |
 ## Sliding Window
 |  |
 | ------- |
