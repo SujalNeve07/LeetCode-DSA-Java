@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0241-different-ways-to-add-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0241-different-ways-to-add-parentheses) |
 | [0300-longest-increasing-subsequence](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0322-coin-change) |
 | [0486-predict-the-winner](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0486-predict-the-winner) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0189-rotate-array) |
+| [0241-different-ways-to-add-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0241-different-ways-to-add-parentheses) |
 | [0292-nim-game](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0367-valid-perfect-square) |
 | [0390-elimination-game](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0390-elimination-game) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0070-climbing-stairs) |
+| [0241-different-ways-to-add-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0206-reverse-linked-list) |
+| [0241-different-ways-to-add-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0241-different-ways-to-add-parentheses) |
 | [0390-elimination-game](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0390-elimination-game) |
 | [0486-predict-the-winner](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0509-fibonacci-number) |
@@ -520,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0079-word-search) |
+| [0241-different-ways-to-add-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0241-different-ways-to-add-parentheses) |
 | [0306-additive-number](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0306-additive-number) |
 | [0344-reverse-string](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0383-ransom-note) |
@@ -712,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/SujalNeve07/LeetCode-DSA-Java/tree/master/0241-different-ways-to-add-parentheses) |
 ## Ordered Set
 |  |
 | ------- |
